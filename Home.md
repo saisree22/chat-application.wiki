@@ -2,8 +2,7 @@ Welcome to the chat-application wiki!
 
 
 INTRODUCTION
-	
-        Every man made entity is first a concept in someone’s mind.  Computing systems like other products of technology are developed in response to perceived needs.  Sources of software product ideas include externally generated customer requirements, internal organizational requirements, marketing plans and organizational mission plans.    Most software development organizations are very selective in deciding which products to develop; not all targets of opportunity are exploited.  The decision to proceed is usually based on the outcome of a feasibility study.
+	Every man made entity is first a concept in someone’s mind.  Computing systems like other products of technology are developed in response to perceived needs.  Sources of software product ideas include externally generated customer requirements, internal organizational requirements, marketing plans and organizational mission plans.    Most software development organizations are very selective in deciding which products to develop; not all targets of opportunity are exploited.  The decision to proceed is usually based on the outcome of a feasibility study.
 
         The first step in planning a software project is to prepare in the customers terminology, a concise statement of the problem to be solved and the constraints that exist for its solution.  The definitive problem statement should include a description of the present situation and the goals to be achieved by the new system.
 
