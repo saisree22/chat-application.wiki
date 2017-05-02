@@ -8,6 +8,7 @@ Welcome to the chat-application wiki!
 
 **PROBLEM DEFINITION**
 This project involves in creating a separate rooms while chatting and inviting only your friends for that room.  Though you are part of any other private or public chat, this project allows you to send messages only to your group members by selecting them before sending messages. 
+
 PROBLEM DESCRIPTION
 	It is often said that early planning is impossible because precise information concerning project goals, customer needs and product constraints is not available at the beginning of a software project, but a major purpose of the planning phase is to clarify goals, needs and constraints.  The difficulty of planning should not discourage this most important activity.  
 A software product becomes better understood as it progresses through analysis, design and implementation; however, a software project should not be commissioned until enough information is available to permit preliminary planning.  It must be recognized that preliminary plans will be modified as the work products evolve; planning for change is one of the key aspects of successful planning.
