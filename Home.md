@@ -8,9 +8,6 @@ INTRODUCTION
 
 	Problem definition requires a thorough understanding of the problem domain and the problem environment.  Techniques for gaining this knowledge include customer interview, observation of problem tasks and actual performance of the tasks by the planner.  The planner must be highly skilled in the techniques of the problem definition because different customer representatives will have different viewpoints, biases and prejudices that will influence their perception of the problem area.  In addition, customer representatives may not be familiar with the capabilities that a computer can offer in their situation, and customer representative are seldom able to formulate their problems in a manner that yield to logical, algorithmic analysis.
 
-
-
-
 PROBLEM DEFINITION
 This project involves in creating a separate rooms while chatting and inviting only your friends for that room.  Though you are part of any other private or public chat, this project allows you to send messages only to your group members by selecting them before sending messages. 
 PROBLEM DESCRIPTION
